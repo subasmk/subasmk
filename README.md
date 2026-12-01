@@ -1,134 +1,35 @@
-<div align="center">
+<h1 align="center">Hello! I'm Subash Mk 👋</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=200&section=header&text=Subash%20M&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20and%20Data%20Science%20Student%20-%20Full%20Stack%20-%20GenAI%20-%20Cybersecurity&descAlignY=60&descSize=17" alt="Subash M" width="100%"/>
+<p align="center">
+  <img src="assets/collector-profile.svg" width="100%" alt="Subash Mk collector profile">
+</p>
 
-<a href="https://subashmk.xyz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=2563EB&center=true&vCenter=true&width=700&height=40&lines= Founder+of+Nientra%2C+tools+for+people+who%27d+rather+do+less;Building+AI-powered+apps+that+people+use;Full+stack+%7C+Flutter+%7C+React+%7C+Supabase;Exploring+LLMs%2C+RAG+and+cybersecurity;Learning+in+public%2C+shipping+every+week" alt="Typing intro"/></a>
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="About me">
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-subasmk.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white)](https://subasmk.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/subasmk)
-[![LeetCode](https://img.shields.io/badge/LeetCode-subasmk-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/subasmk/)
+<p align="center">
+  <img src="assets/featured.svg" width="100%" alt="Featured project: Relay (Daru)">
+</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=subasmk&label=Profile+views&color=2563eb&style=flat-square)
-![Followers](https://img.shields.io/github/followers/subasmk?style=flat-square&color=2563eb)
-![Stars](https://img.shields.io/github/stars/subasmk?style=flat-square&color=2563eb&label=Stars)
-![Last commit](https://img.shields.io/github/last-commit/subasmk/subasmk?style=flat-square&color=2563eb)
+<p align="center">
+  <img src="assets/tech-stack.svg" width="100%" alt="Tech stack">
+</p>
 
-</div>
+<p align="center">
+  <img src="assets/achievements.svg" width="100%" alt="Achievements and experience">
+</p>
 
-## 👋 About me
+<p align="center">
+  <a href="https://www.linkedin.com/"><img src="assets/connect-linkedin.svg" width="260" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://github.com/subasmk"><img src="assets/connect-github.svg" width="260" alt="GitHub"></a>
+</p>
 
-I'm a B.Tech student in **AI & Data Science** who learns by building: pick a skill, make a real project with it, ship it. So far that means mobile apps, AI-powered web apps and offline retrieval tools.
+<p align="center">
+  <a href="https://subashmk.xyz">🌐 subashmk.xyz</a> &nbsp;·&nbsp; <a href="https://nientra.xyz">🦊 nientra.xyz</a>
+</p>
 
-| | |
-|:--|:--|
-| 🔨 **Building** | AI-powered apps with LLMs and RAG |
-| 📚 **Learning** | Cybersecurity, GenAI, cloud, AI agents |
-| 💪 **Strong at** | Full stack web and Flutter apps |
-| 🚀 **Founder** | [Nientra](https://nientra.vercel.app), tools for people who'd rather do less |
-
-## 🏢 Nientra
-
-<div align="center">
-
-<a href="https://nientra.vercel.app"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:121212,70:121212,100:e63a2e&height=120&section=header&text=NIENTRA&fontSize=46&fontColor=fffdf5&fontAlignY=42&desc=Work%20less.%20Win%20more.&descAlignY=68&descSize=16" alt="Nientra" width="100%"/></a>
-
-</div>
-
-The name comes from the Italian *niente* (nothing). Early-stage project, not a registered company.
-
-[![Nientra](https://img.shields.io/badge/Nientra-nientra.vercel.app-e63a2e?style=for-the-badge)](https://nientra.vercel.app)
-[![Org](https://img.shields.io/badge/GitHub-Nientra-121212?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nientra)
-
-## 🚀 Featured projects
-
-| Project | What it does | Stack |
-|:--|:--|:--|
-| 📱 **[TrackMe](https://github.com/subasmk/Trackme)** | Habit and quest tracker with streaks, home-screen widgets, profiles and friends | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
-| 🎤 **[MockMentor](https://mock-mentor-taupe.vercel.app/)** | AI interviewer: resume-based voice questions, confidence and communication scoring ([code](https://github.com/subasmk/MOCK-MENTOR)) | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![LLM](https://img.shields.io/badge/LLM_APIs-7C3AED?style=flat-square) |
-| 🧠 **Brainvault** *(private)* | Offline RAG study assistant that answers from your semester notes | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0ea5e9?style=flat-square) |
-| 🎯 **[Skill Land](https://skill-land.vercel.app)** | Skill-building app for students and builders | ![Web](https://img.shields.io/badge/Web_App-2563eb?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white) |
-| 🌐 **[Portfolio](https://subasmk.vercel.app)** | Personal site with projects and skills | ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white) |
-
-## 🛠 Tech stack
-
-<div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,js,ts,java,dart,html,css&perline=7" alt="Languages"/>
-
-**Frameworks and libraries**<br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,flutter,tailwind,vite&perline=5" alt="Frameworks"/>
-
-**Databases and backend**<br/>
-<img src="https://skillicons.dev/icons?i=supabase,postgres" alt="Databases"/>
-
-**Tools and platforms**<br/>
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,vercel,vscode,postman&perline=7" alt="Tools"/>
-
-</div>
-
-<details>
-<summary><b>Full skills list</b></summary>
-
-- **Languages:** Python, Java, JavaScript, TypeScript, Dart, SQL
-- **Frontend and mobile:** React, Flutter, HTML, CSS, Tailwind
-- **Backend and data:** Node.js, Supabase, PostgreSQL, REST APIs
-- **AI:** LLM APIs, RAG, prompt design, Pandas, Scikit-learn
-- **Tools:** Git, GitHub Actions, Docker, Linux, Vercel
-
-</details>
-
-## 📊 GitHub activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=subasmk&show_icons=true&theme=github_dark&hide_border=true&count_private=true&cache_seconds=14400" alt="Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subasmk&layout=compact&theme=github_dark&hide_border=true&cache_seconds=14400" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=subasmk&theme=github-dark&hide_border=true&border_radius=10" alt="GitHub streak"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=subasmk&theme=github_dark&utcOffset=5.5" alt="Productive time"/>
-
-<img src="https://raw.githubusercontent.com/subasmk/subasmk/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
-
-</div>
-
-## 🧩 LeetCode
-
-<div align="center">
-
-<a href="https://leetcode.com/u/subasmk/"><img src="https://leetcard.jacoblin.cool/subasmk?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="80%"/></a>
-
-</div>
-
-## 🏆 Hackathons
-
-| Event | What I did | Status |
-|:--|:--|:--|
-| **IBM Bob 2.0 Hackathon** (lablab.ai) | Built [MockMentor](https://github.com/subasmk/MOCK-MENTOR) with a teammate using the IBM Bob IDE | Submitted, Sep 2026 |
-| **Smart India Hackathon 2026** | Working on an entry with my team | Participating |
-
-## 🎯 Roadmap
-
-- [x] Full stack web apps (React, Node.js)
-- [x] Cross-platform apps (Flutter, Supabase)
-- [x] LLM-powered features and retrieval (RAG)
-- [ ] Cybersecurity fundamentals and secure app design
-- [ ] Cloud deployment (AWS) and CI/CD
-- [ ] AI agents
-
-## ✍️ Writing and updates
-
-I share what I build on [LinkedIn](https://linkedin.com/in/subasmk) and keep build notes in [subasmk/journal](https://github.com/subasmk/journal).
-
-## 📬 Contact
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=vercel&logoColor=white)](https://subasmk.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/subasmk)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/subasmk/)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=100&section=footer" width="100%" alt=""/>
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=500&color=35C4FF&center=true&vCenter=true&width=435&lines=Founder+%40+Nientra+%F0%9F%9A%80;Work+Less%2C+Win+More!;Keep+building!+Keep+shipping!+%F0%9F%92%BB" alt="Founder @ Nientra — Work Less, Win More!">
+</p>
