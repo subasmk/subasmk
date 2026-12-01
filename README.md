@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/"><img src="assets/connect-linkedin.svg" width="260" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/subasmk"><img src="assets/connect-linkedin.svg" width="260" alt="LinkedIn"></a>
   &nbsp;
   <a href="https://github.com/subasmk"><img src="assets/connect-github.svg" width="260" alt="GitHub"></a>
 </p>
