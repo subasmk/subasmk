@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+concurrency: profile-cards
 
 jobs:
   update:
