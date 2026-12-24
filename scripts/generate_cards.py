@@ -3,7 +3,7 @@
 import base64, html, json, os, textwrap, urllib.request
 from datetime import datetime, timezone
 
-USER = os.environ.get("GH_USER", "Ann-Artist")
+USER = os.environ.get("GH_USER", "subasmk")
 TOKEN = os.environ.get("GITHUB_TOKEN")
 COLORS = {"TypeScript":"#3178c6","JavaScript":"#f0db4f","HTML":"#e34c26","PHP":"#4f5b93","CSS":"#a97bc4","Python":"#3776ab",
           "Java":"#e76f00","C++":"#00599c","C":"#6e7681","Jupyter Notebook":"#da5b0b","Shell":"#89e051"}
